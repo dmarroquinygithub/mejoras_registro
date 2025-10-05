@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921340376867",
+    "project_id": "app-progra-ii",
+    "storage_bucket": "app-progra-ii.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921340376867:android:8fe0da41fc631f6f69be96",
+        "android_client_info": {
+          "package_name": "com.example.clase7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrLDdCQWfxoUA6OSvW9M177DVDH8-3e6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
